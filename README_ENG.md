@@ -1,6 +1,6 @@
 # **UltraNX2** by **[redraz](https://github.com/redraz)**
 
-### [Telegram group](https://t.me/UltraNX) - Don't be afraid to write in English, we will understand everything and answer you!
+### [Wiki](https://github.com/Ultra-NX/UltraNX2/wiki/Home-EN) | [Telegram group](https://t.me/UltraNX) - Don't be afraid to write in English, we will understand everything and answer you!
 
 ### WORK IN PROGRESS!
 
@@ -14,6 +14,7 @@
 
 * One of the first CFWs for Switch 2
 * Includes only the best and proven components available, covering a wide range of tasks
+* A detailed [Wiki](https://github.com/Ultra-NX/UltraNX2/wiki/Home-EN) containing answers to almost all questions **(WIP)**
 
 
 
