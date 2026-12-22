@@ -1,10 +1,12 @@
-nx2-flow 0.8.2: https://github.com/Olmectron/nx2-flow (the source of both programs)
+nx2-flow 0.9.1: https://github.com/Olmectron/nx2-flow (the source of both programs)
 
 nx2-flow.nro, the menu: GPL-2.0-or-later (the first text below). Its fonts are Aileron Regular (CC0) and nx2-layered's pixel
 font. Its code that starts a game through kaiHEN's LayeredFS (menu/source/lfs/) is shared with nx2-layered, MIT; it unpacks NUP
 files with Zstandard's decoder (BSD); it runs styles' scripts with QuickJS-ng (MIT); it draws with Mesa's EGL and OpenGL ES over
 OunceVK (MIT, with zlib's license for parts), linked in. Its movie player is FFmpeg (https://ffmpeg.org, GPL-2.0-or-later: the
 first text), with dav1d (BSD) and bzip2, linked in.
+/nx2-flow/standin.nso, the service stand-in: GPL-2.0-only (the same first text); its source is the standin folder of
+https://github.com/Olmectron/kaihen/tree/nx2-usb-romfs-autoloader-20261208.1
 nx2-game.nro, the game loader: MIT (the second text), with Zstandard's decoder (BSD).
 
 ==================== menu/LICENSE ====================
