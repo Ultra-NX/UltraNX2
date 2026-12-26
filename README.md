@@ -33,16 +33,15 @@
 
 1. **Программы (Homebrews)**
    * [nx2-flow](https://github.com/Olmectron/nx2-flow) - Программа для запуска дампов игр (NUP/NSP/LayeredFS)
-   * [kaihen-updater](https://github.com/redraz/kaihen-updater) - Программа для обновления и перезапуска KaiHEN без перезагрузки
+   * [UltraNX2-Updater](https://github.com/Ultra-NX/UltraNX2-Updater) - Программа для установки/обновления UltraNX2 и перезапуска KaiHEN без перезагрузки
    * [ounceshell](https://github.com/ouncebrew/kaihen) - Файловый менеджер и обычный FTP сервер
    * [JKSV-NS2](https://github.com/Aster145/JKSV-NS2) - Программа для бэкапа и восстановления сохранений
    * [SW2Transfer](https://github.com/Rodpad/SW2Transfer) - Программа для беспроводной многопоточной передачи файлов, заметно быстрее чем FTP
    * [NXGallery](https://github.com/wowilookgood/NXGallery) - Программа для просмотра и скачивания скриншотов и видео из галереи
-   * [ounce-mtp](https://github.com/asuasu/ounce-mtp) - Быстрый MTP сервер
    * **Инструменты (Tools)**
      - [Civ-Autoloader](https://github.com/SeanHeuc/Civ-Autoloader) - Установщик сохранения с эксплоитом в Civilization VII
-     - [Blacklist Manager](https://github.com/WolfThatMoos/blacklist-tool) - Программа для удаления игры из чёрного списка (Снятие Supernag)
-     - [VersionForge](https://github.com/hellmew/VersionForge) - Программа для понижения версий игр, и снятия просьбы обновить игру, а также для работы с апдейтами и длс
+     - [blacklist-tool (Blacklist Manager)](https://github.com/WolfThatMoos/blacklist-tool) - Программа для удаления игр из чёрного списка (Снятие Supernag)
+     - [VersionForge](https://github.com/hellmew/VersionForge) - Программа дампа/установки обновлений игр, а так же для снятия просьбы обновить игру
 
 
 
