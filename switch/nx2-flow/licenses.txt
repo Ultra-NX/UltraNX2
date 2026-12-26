@@ -1,4 +1,4 @@
-nx2-flow 0.9.1: https://github.com/Olmectron/nx2-flow (the source of both programs)
+nx2-flow 0.9.2: https://github.com/Olmectron/nx2-flow (the source of both programs)
 
 nx2-flow.nro, the menu: GPL-2.0-or-later (the first text below). Its fonts are Aileron Regular (CC0) and nx2-layered's pixel
 font. Its code that starts a game through kaiHEN's LayeredFS (menu/source/lfs/) is shared with nx2-layered, MIT; it unpacks NUP

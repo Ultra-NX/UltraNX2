@@ -42,7 +42,7 @@
    * **Инструменты (Tools)**
      - [Civ-Autoloader](https://github.com/SeanHeuc/Civ-Autoloader) - Установщик сохранения с эксплоитом в Civilization VII
      - [Blacklist Manager](https://github.com/WolfThatMoos/blacklist-tool) - Программа для удаления игры из чёрного списка (Снятие Supernag)
-     - [VersionForge](https://github.com/jasdhfafdsf-web/VersionForge) - Программа для понижения версий игр, и снятия просьбы обновить игру, а также для работы с апдейтами и длс
+     - [VersionForge](https://github.com/hellmew/VersionForge) - Программа для понижения версий игр, и снятия просьбы обновить игру, а также для работы с апдейтами и длс
 
 
 
