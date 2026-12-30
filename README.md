@@ -34,22 +34,24 @@
    * [kaihen-ftpd-plugin](https://github.com/NerdsMcGee/kaihen-ftpd-plugin) - FTP сервер, всегда работающий в фоне
 
 1. **Оверлеи**
+   * [Ultrahand](https://github.com/ppkantorski/Ultrahand-Overlay) - Основное меню-оверлей для запуска других оверлеев и пакетов скриптов
    * [Sky OC](https://github.com/Horizon-OC/Sky-OC) - Оверлей для разгона
       - Разгон GPU/RAM работает только на зарядке  
       (Можно подключить 1 кабель в 2 порта, чтобы консоль заряжала себя сама)
       - Лимиты RAM MHz: Samsung - 3200 MHz, Micron - 3750 MHz, Hynix - 4200 MHz
 
 1. **Программы**
-   * [UltraNX2-Updater](https://github.com/Ultra-NX/UltraNX2-Updater) - Программа для установки/обновления UltraNX2 и перезапуска KaiHEN без перезагрузки
+   * [UltraNX2 Updater](https://github.com/Ultra-NX/UltraNX2-Updater) - Программа для установки/обновления UltraNX2 и перезапуска KaiHEN без перезагрузки
+   * [Ultrahand Reload](https://github.com/ppkantorski/Ultrahand-Overlay) - Программа для перезапуска зависшего/вылетевшего Ultrahand Overlay
    * [nx2-flow](https://github.com/Olmectron/nx2-flow) - Программа для запуска дампов игр (NUP/NSP/LayeredFS)
    * [ounceshell](https://github.com/kurumuz/ounceshell) - Файловый менеджер и обычный FTP сервер
    * [JKSV-NS2](https://github.com/Aster145/JKSV-NS2) - Программа для бэкапа и восстановления сохранений
    * [SW2Transfer](https://github.com/Rodpad/SW2Transfer) - Программа для беспроводной многопоточной передачи файлов, заметно быстрее чем FTP
    * [NXGallery](https://github.com/wowilookgood/NXGallery) - Программа для просмотра и скачивания скриншотов и видео из галереи
    * **Инструменты (Tools)**
-     - [Civ-Autoloader](https://github.com/SeanHeuc/Civ-Autoloader) - Установщик сохранения с эксплоитом в Civilization VII
-     - [Blacklist Manager](https://github.com/WolfThatMoos/blacklist-tool) - Программа для удаления игр из чёрного списка (Снятие Supernag)
-     - [VersionForge](https://github.com/hellmew/VersionForge) - Программа дампа/установки обновлений игр, а так же для снятия просьбы обновить игру
+      - [Civ-Autoloader](https://github.com/SeanHeuc/Civ-Autoloader) - Установщик сохранения с эксплоитом в Civilization VII
+      - [Blacklist Manager](https://github.com/WolfThatMoos/blacklist-tool) - Программа для удаления игр из чёрного списка (Снятие Supernag)
+      - [VersionForge](https://github.com/hellmew/VersionForge) - Программа дампа/установки обновлений игр, а так же для снятия просьбы обновить игру
 
 
 
