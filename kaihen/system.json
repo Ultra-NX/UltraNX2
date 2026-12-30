@@ -1,6 +1,5 @@
 {
-  "version": "20261219.1",
-  "hen_reload": 1,
+  "version": "1.0.0",
   "components": [
     {
       "name": "libounce",
