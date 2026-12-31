@@ -40,7 +40,7 @@
 
 1. **Homebrews**
    * [UltraNX2-Updater](https://github.com/Ultra-NX/UltraNX2-Updater) - A tool for installing/updating UltraNX2 and reloading KaiHEN without a reboot
-   * [Ultrahand Reload](https://github.com/Ultra-NX/UltraNX2-Updater) - A tool to restart a frozen or crashed Ultrahand Overlay
+   * [Ultrahand Reload](https://github.com/ppkantorski/Ultrahand-Overlay) - A tool to restart a frozen or crashed Ultrahand Overlay
    * [nx2-flow](https://github.com/Olmectron/nx2-flow) - App for launching game dumps (NUP/NSP/LayeredFS)
    * [ounceshell](https://github.com/kurumuz/ounceshell) - File manager and standard FTP server
    * [JKSV-NX2](https://github.com/Aster145/JKSV-NS2) - App for backing up and restoring saves

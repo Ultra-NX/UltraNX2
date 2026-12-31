@@ -22,7 +22,7 @@
 
 ## Состав **UltraNX2**
 
-1. **[KaiHEN](https://github.com/SeanHeuc/kaihen)** - KaiHEN, кастомная прошивка для Nintendo Switch 2
+1. **[KaiHEN](https://github.com/ouncebrew/kaihen)** - KaiHEN, кастомная прошивка для Nintendo Switch 2
    * [hbmenu grid](https://github.com/redraz/hbmenu-grid) - Форк hbmenu с поддержкой тем с удобным расположением хоумбрю сеткой, а не в ряд
 
 
